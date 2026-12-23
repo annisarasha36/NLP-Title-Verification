@@ -1,0 +1,28 @@
+{
+    "model_name": "indobenchmark/indobert-base-p1",
+    "pooling": "masked_mean_pooling",
+    "max_length": 128,
+    "selection_metric": "f1_score",
+    "selected_method": "Research Focus",
+    "selection_dataset": "calibration",
+    "configurations": {
+        "Research Focus": {
+            "alpha": 0.0,
+            "focus_weight": 1.0,
+            "threshold": 0.79,
+            "calibration_f1": 0.8148148148148148
+        },
+        "Hybrid": {
+            "alpha": 0.1,
+            "focus_weight": 0.9,
+            "threshold": 0.77,
+            "calibration_f1": 0.8148148148148148
+        },
+        "Full Title": {
+            "alpha": 1.0,
+            "focus_weight": 0.0,
+            "threshold": 0.75,
+            "calibration_f1": 0.7142857142857143
+        }
+    }
+}
